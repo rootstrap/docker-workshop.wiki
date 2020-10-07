@@ -6,9 +6,15 @@ In this Wiki we will provide one entry per session, including topics, recommende
 [Workshop Notion page](https://www.notion.so/rootstrap/Docker-for-Devs-ce01fd7127204da1aa6c4ba0c676fc11)
 
 
-### Recommended courses
-https://learndocker.online/
-https://www.pluralsight.com/courses/docker-deep-dive-update
+### Recommended (free) courses
+
+We will refer to specific sections in these as recommended "reading" for each session
+
+Beginner level
+* [Learn Docker!](https://learndocker.online/)
+
+Intermediate level
+* [Docker Deep Dive](https://www.pluralsight.com/courses/docker-deep-dive-update)
 
 ### Reference documentation
 * Docker Overview: https://docs.docker.com/get-started/overview/
