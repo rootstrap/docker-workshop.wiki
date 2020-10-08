@@ -1,5 +1,7 @@
 ## Welcome to the Docker Workshop Wiki!
 
+<img src="https://www.aldakur.net/wp-content/uploads/2017/03/docker-logo.png" height="300" />
+
 This repo will contain code for the workshop assignments and accompanying materials.
 In this Wiki we will provide one entry per session, including topics, recommended supplemental readings, links to recording and slides, description of each assignment and a link to a proposed solution.
 
