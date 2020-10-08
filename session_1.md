@@ -27,3 +27,11 @@ A very quick recap of all the major concepts around containers and why it is imp
 * [docker run](https://docs.docker.com/engine/reference/run/)
 
 ## Assignment
+
+Launch a local dev environment using the Rails API base along with a Postgres DB. 
+* The API container needs to be able to resolve the DB hostname, and authenticate with it (using environment variables)
+* The API needs to expose a port in our locahost so we can reach the app.
+* We want to be able to persist data, so the Postgres container should mount a local folder as its data folder. In order to validate this we can perform changes through the Rails container (db migrations, creating an admin user), then kill and recreate both containers.
+
+### Solution:
+TBD
