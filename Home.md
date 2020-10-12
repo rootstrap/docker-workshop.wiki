@@ -19,6 +19,7 @@ Intermediate level
 * [Docker Deep Dive](https://www.pluralsight.com/courses/docker-deep-dive-update)
 
 ### Reference documentation
+* [Cheat Sheet](https://www.docker.com/sites/default/files/d8/2019-09/docker-cheat-sheet.pdf)
 * Docker Overview: https://docs.docker.com/get-started/overview/
 * Install Docker on Mac: https://docs.docker.com/docker-for-mac/install/
 * Dockerfile reference: https://docs.docker.com/engine/reference/builder/
