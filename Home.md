@@ -19,13 +19,17 @@ Intermediate level
 * [Docker Deep Dive](https://www.pluralsight.com/courses/docker-deep-dive-update)
 
 ### Reference documentation
-* [Cheat Sheet](https://www.docker.com/sites/default/files/d8/2019-09/docker-cheat-sheet.pdf)
 * Docker Overview: https://docs.docker.com/get-started/overview/
 * Install Docker on Mac: https://docs.docker.com/docker-for-mac/install/
 * Dockerfile reference: https://docs.docker.com/engine/reference/builder/
 * Volumes: https://docs.docker.com/storage/volumes/
 * Network: https://docs.docker.com/network/
 * Docker run: https://docs.docker.com/engine/reference/commandline/run/
+
+### Cheat Sheets
+* Basic: https://www.docker.com/sites/default/files/d8/2019-09/docker-cheat-sheet.pdf
+* Advanced: https://dockerlabs.collabnix.com/docker/cheatsheet/
+
 
 ### Sessions
 * [Session 1: Docker 101](session_1)
