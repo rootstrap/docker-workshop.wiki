@@ -25,6 +25,11 @@ A very quick recap of all the major concepts around containers and why it is imp
 
 ## Reference documentation
 * [docker run](https://docs.docker.com/engine/reference/run/)
+* [docker exec](https://docs.docker.com/engine/reference/commandline/exec/)
+* [docker inspect](https://docs.docker.com/engine/reference/commandline/inspect/)
+
+## Slides
+https://docs.google.com/presentation/d/1pOQBuXkJH-aArHWwV5yrkvXA0x4CN4e8PLduiSP_61Y/edit?usp=sharing
 
 ## Assignment
 
