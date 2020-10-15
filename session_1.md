@@ -37,6 +37,8 @@ https://docs.google.com/presentation/d/1pOQBuXkJH-aArHWwV5yrkvXA0x4CN4e8PLduiSP_
 ## Assignment
 
 Launch a local dev environment using the Rails API base along with a Postgres DB. 
+* The RS Rails API base can be pulled from Docker Hub: https://hub.docker.com/r/rootstrap/rails-base
+* For Postgres and Redis we can also use the latest official versions in Docker Hub
 * The API container needs to be able to resolve the DB hostname, and authenticate with it (using environment variables)
 * The API needs to expose a port in our locahost so we can reach the app.
 * We want to be able to persist data, so the Postgres container should mount a local folder as its data folder. In order to validate this we can perform changes through the Rails container (db migrations, creating an admin user), then kill and recreate both containers.
