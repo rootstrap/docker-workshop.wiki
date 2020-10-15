@@ -31,6 +31,9 @@ A very quick recap of all the major concepts around containers and why it is imp
 ## Slides
 https://docs.google.com/presentation/d/1pOQBuXkJH-aArHWwV5yrkvXA0x4CN4e8PLduiSP_61Y/edit?usp=sharing
 
+## Recording
+[link to be posted here]
+
 ## Assignment
 
 Launch a local dev environment using the Rails API base along with a Postgres DB. 
