@@ -28,11 +28,10 @@ A very quick recap of all the major concepts around containers and why it is imp
 * [docker exec](https://docs.docker.com/engine/reference/commandline/exec/)
 * [docker inspect](https://docs.docker.com/engine/reference/commandline/inspect/)
 
-## Slides
-https://docs.google.com/presentation/d/1pOQBuXkJH-aArHWwV5yrkvXA0x4CN4e8PLduiSP_61Y/edit?usp=sharing
+## Session content
+* [Slides](https://docs.google.com/presentation/d/1pOQBuXkJH-aArHWwV5yrkvXA0x4CN4e8PLduiSP_61Y/edit?usp=sharing)
+* [Zoom Recording](https://us02web.zoom.us/rec/share/zu3DkY1bDeyo-2x8DhQRVkZfq7NmPWu9uKd8XLwxN0FiLial34AqTG8jKa5T9RbD.DsUhxH6nklPFgmIL)
 
-## Recording
-[link to be posted here]
 
 ## Assignment
 
