@@ -42,5 +42,4 @@ Launch a local dev environment using the Rails API base along with a Postgres DB
 * The API needs to expose a port in our locahost so we can reach the app.
 * We want to be able to persist data, so the Postgres container should mount a local folder as its data folder. In order to validate this we can perform changes through the Rails container (db migrations, creating an admin user), then kill and recreate both containers.
 
-### Solution:
-TBD
+### [Solution](https://github.com/rootstrap/docker-workshop/tree/main/session%201)
