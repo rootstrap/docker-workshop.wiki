@@ -34,6 +34,8 @@ A dive into the anatomy of a Dockerfile, and how to get, build and publish image
 
 ## Session content
 
+* [Slides](https://docs.google.com/presentation/d/1bRBSZLUjJHoCSL5si4kkVsdGgs3pl80hc0IVSAByU3k/edit?usp=sharing)
+
 ## Assignment
 
 [TBD]
