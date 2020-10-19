@@ -19,15 +19,21 @@ A dive into the anatomy of a Dockerfile, and how to get, build and publish image
 ## Pre-Reqs
 
 * Session 1 and/or Get Started learning modules in Docker site
+* Assignment will build upon Session 1's
 
 ## Recommended reading and lectures
 
 * [Learn Docker! Section 2 - Docker Fundamentals](https://learndocker.online/courses/2/overview/info?expandedSection=outline)
 * [Rails on Docker lab](https://github.com/docker/labs/tree/master/developer-tools/ruby)
+* [Docker Deep Dive Section 5 - Working with Images](https://app.pluralsight.com/course-player?clipId=2abb82d1-2e6b-4441-8cf7-d51827827dfc)
 
 ## Reference documentation
 
 * [docker build](https://docs.docker.com/engine/reference/commandline/build/)
 * [Dockerfile](https://docs.docker.com/engine/reference/builder/)
 
+## Session content
+
 ## Assignment
+
+[TBD]
