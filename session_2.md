@@ -38,4 +38,15 @@ A dive into the anatomy of a Dockerfile, and how to get, build and publish image
 
 ## Assignment
 
+We built a very simple Dockerfile for our React Base (https://github.com/rootstrap/react-base), but it has several problems:
+* Build takes a long time to start and the resulting image is very heavy. This is because we are using a large build context.
+    * Add a .dockerignore file to leave node_modules and other unnecesary files out of the build context
+* Build is relatively fast but container takes a long time to come up. This is because we are doing SSR compilation at runtime. It is best to do all compilation at build time.
+    * Split the entrypoint ("`npm run ssr`") into its component steps -> you can check what these are in the `package.json` file. 
+* Compilation during build time means we need to pass the environment variables at this stage. We need to connect our React app to the Rails API, and we cannot hardcode variables in the Dockerfile
+    * Use Build Arguments to retrieve the proper value for the API endpoint during build time
+* Make sure the resulting FE app can talk to the Backend!
+* Look for any other improvements that can be made to this image, either in build- or launch-time, image size, security, customization capabilities, etc.
+
+### Solution
 [TBD]
