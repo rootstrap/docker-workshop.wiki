@@ -15,12 +15,12 @@ An introduction to Docker Compose, the standard tool for defining and running mu
         * dependencies
     * networks
     * volumes
-* Comnpose for deployment
+* Compose for deployment
 
 ## Pre-Reqs
 
-* Session 1 and/or Get Started learning modules in Docker site
-* Assignment will build upon Session 1's
+* Sessions 1-2 and/or Get Started learning modules in Docker site
+* Assignment will build upon Session 2's
 
 ## Recommended reading and lectures
 
