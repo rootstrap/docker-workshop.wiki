@@ -1,0 +1,47 @@
+# Session 3 - Docker Compose 
+
+An introduction to Docker Compose, the standard tool for defining and running multi-container applications
+
+<img src="https://miro.medium.com/max/3840/1*dWH_BbBIrqpsAxYbLpvpdA.png" height="300" />
+
+## Topics
+
+* Intro: A brief recap of where Compose came from and where it is today
+* The anatomy of a compose file
+    * version
+    * services
+        * container specification
+        * env vars
+        * dependencies
+    * networks
+    * volumes
+* Comnpose for deployment
+
+## Pre-Reqs
+
+* Session 1 and/or Get Started learning modules in Docker site
+* Assignment will build upon Session 1's
+
+## Recommended reading and lectures
+
+* [Getting Started with Compose](https://docs.docker.com/compose/gettingstarted/)
+* [Learn Docker! Section 3 - Utilizing Docker - Running Containers](https://learndocker.online/courses/3/170?expandedSection=outline)
+
+### Recommended Hands-on Demos
+
+* [Dockerlabs Demo - Voting App](https://github.com/collabnix/dockerlabs/tree/master/play-with-docker/example-voting-app)
+
+## Reference documentation
+
+* [docker compose](https://docs.docker.com/compose/compose-file/)
+* [Cheatsheet](https://dockerlabs.collabnix.com/docker/cheatsheet/)
+
+## Session content
+
+* [Slides]()
+
+## Assignment
+
+
+### Solution
+[TBD]
