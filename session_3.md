@@ -38,7 +38,8 @@ An introduction to Docker Compose, the standard tool for defining and running mu
 
 ## Session content
 
-* [Slides]()
+* [Slides](https://docs.google.com/presentation/d/10UuGUJmHJxbMx-uGRd85wkdKhNImCZWFUzevmeiNAio/edit?usp=sharing)
+* [Recording](https://us02web.zoom.us/rec/share/odxGGkytO0UyRuEg7GnmGiuU6WEencms39xe1r2HjSMgALVXoX1kfpzLWnrM-U-s.TbOMFUFQ0VrCG39e)
 
 ## Assignment
 [TBD]
