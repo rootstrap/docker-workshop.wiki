@@ -42,7 +42,9 @@ An introduction to Docker Compose, the standard tool for defining and running mu
 * [Recording](https://us02web.zoom.us/rec/share/odxGGkytO0UyRuEg7GnmGiuU6WEencms39xe1r2HjSMgALVXoX1kfpzLWnrM-U-s.TbOMFUFQ0VrCG39e)
 
 ## Assignment
-[TBD]
+* Improve the configuration of the .env file.
+* Improve the hostname to connect to the database.
+* Make general improvements.
 
 ### Solution
 [TBD]
