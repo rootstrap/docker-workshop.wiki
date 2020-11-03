@@ -35,6 +35,7 @@ An introduction to Docker Compose, the standard tool for defining and running mu
 
 * [docker compose](https://docs.docker.com/compose/compose-file/)
 * [Cheatsheet](https://dockerlabs.collabnix.com/docker/cheatsheet/)
+* [Simple Cheatsheet](https://devhints.io/docker-compose/)
 
 ## Session content
 
