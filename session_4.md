@@ -1,29 +1,47 @@
 # Session 4 - Deploying Services
 
-Moving from a Compose file to a deployable setup in a not-quite-yet-Production environment, using Docker Swarm. Plus an alternative example for deploying with Docker against Heroku.
+Moving from a Compose file to a deployable setup in a (not-quite-yet-)Production environment, using Docker Swarm. 
 
-<img src="https://miro.medium.com/max/3840/1*dWH_BbBIrqpsAxYbLpvpdA.png" height="300" />
+<img src="https://codefresh.io/wp-content/uploads/2016/12/compose_swarm.png" height="300" />
 
 ## Topics
 
+* An Introduction to Docker Swarm
+* Defining, running, updating and scaling services with Docker
+* From the Compose file to the Stack file
+* Deploying distributed stacks
+* A preview into Production-level orchestration 
 
 ## Pre-Reqs
 
+* Sessions 1-3
 
 ## Recommended reading and lectures
 
-### Recommended Hands-on Demos
+* [Learn Docker! Section 3 - from subsection 'Docker Swarm' onwards](https://learndocker.online/courses/3/196?expandedSection=outline)
+* [Docker Deep Dive Section 8 - Building a Swarm](https://app.pluralsight.com/course-player?clipId=d8106315-3005-4c79-9315-49a9c458144f) 
+* [Docker Deep Dive Section 12 - Deploying in Production](https://app.pluralsight.com/course-player?clipId=d8106315-3005-4c79-9315-49a9c458144f) 
+
+## Recommended Hands-on Demos
+
+(nice example for a quick local deploy)
+* [Docker Labs - Voting App](https://github.com/docker/labs/blob/master/beginner/chapters/votingapp.md)
+
+(examples with a distributed cluster)
+* [Swarm Tutorial](https://docs.docker.com/engine/swarm/swarm-tutorial/)
+* [Play with Docker - Orchestration Hands-on Lab](https://training.play-with-docker.com/orchestration-hol/)
 
 ## Reference documentation
 
+* [docker stack](https://docs.docker.com/engine/reference/commandline/stack/)
 * [Heroku Docker Deploys](https://devcenter.heroku.com/articles/container-registry-and-runtime)
 
 ## Session content
 
-* [Slides]()
+* [Slides](https://docs.google.com/presentation/d/1bsXlnZFimpUFZ1flhAI2wvIUvHhuLhdbQgkMGsF_AzY/edit?usp=sharing)
 
 ## Assignment
-[TBD]
+Heroku offers an easy alternative to Docker Swarm. We can use Heroku's documentation for [deploying an app with Docker](https://devcenter.heroku.com/articles/container-registry-and-runtime) - details to follow.
 
 ### Solution
 [TBD]
