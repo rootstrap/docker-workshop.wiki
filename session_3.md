@@ -58,4 +58,4 @@ Build your own Compose file for the stack shown in class, with a few improvement
     * Since we are running on a single host and mapping host ports, we need to map them so there won't be port conflicts when using multiple instances of the same image.
 
 ### Solution
-[TBD]
+[session 3 folder](https://github.com/rootstrap/docker-workshop/tree/main/session_3)
