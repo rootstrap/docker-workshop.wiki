@@ -43,9 +43,19 @@ An introduction to Docker Compose, the standard tool for defining and running mu
 * [Recording](https://us02web.zoom.us/rec/share/odxGGkytO0UyRuEg7GnmGiuU6WEencms39xe1r2HjSMgALVXoX1kfpzLWnrM-U-s.TbOMFUFQ0VrCG39e)
 
 ## Assignment
-* Improve the configuration of the .env file.
-* Improve the hostname to connect to the database.
-* Make general improvements.
+Build your own Compose file for the stack shown in class, with a few improvements:
+
+* Define 4 services:
+    * Postgres: use official image and specify a custom username/dbname and password
+    * Redis: use official image
+    * Rails API: use RS's public image in rootstrap/rails-base, expose port 3000
+    * React FE: build image from session 2's code and Dockerfile, expose port 8080
+* Have each service read its environment variables from local .env files
+* Define custom docker networks so that FE can talk only to API, and API can also talk to Redis and Postgres
+    * Make sure API can resolve the DB hostname without using the local path and instance id (compose will start it as {folder name} _ {container_name} _ {container_#})
+* Run DB migrations from the Rails instance 
+* After launching, scale both the API and FE services to have several instances each
+    * Since we are running on a single host and mapping host ports, we need to map them so there won't be port conflicts when using multiple instances of the same image.
 
 ### Solution
 [TBD]
