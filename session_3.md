@@ -53,6 +53,7 @@ Build your own Compose file for the stack shown in class, with a few improvement
 * Have each service read its environment variables from local .env files
 * Define custom docker networks so that FE can talk only to API, and API can also talk to Redis and Postgres
     * Make sure API can resolve the DB hostname without using the local path and instance id (compose will start it as {folder name} _ {container_name} _ {container_#})
+* Have API start only after Postgres and Redis are up, and FE start after API
 * Run DB migrations from the Rails instance 
 * After launching, scale both the API and FE services to have several instances each
     * Since we are running on a single host and mapping host ports, we need to map them so there won't be port conflicts when using multiple instances of the same image.
