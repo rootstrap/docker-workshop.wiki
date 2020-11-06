@@ -39,6 +39,7 @@ Moving from a Compose file to a deployable setup in a (not-quite-yet-)Production
 ## Session content
 
 * [Slides](https://docs.google.com/presentation/d/1bsXlnZFimpUFZ1flhAI2wvIUvHhuLhdbQgkMGsF_AzY/edit?usp=sharing)
+* [Recording](https://us02web.zoom.us/rec/share/84Es6h0oYTIKbd8tJbKaLUYImMWr5m5JoH9yjUGwMe5uJkUG1nA3vf0U4uugTG9E.tjK5-11r80tKkyyO)
 
 ## Assignment
 Heroku offers an easy alternative to Docker Swarm. We can use Heroku's documentation for [deploying an app with Docker](https://devcenter.heroku.com/articles/container-registry-and-runtime) - details to follow.
