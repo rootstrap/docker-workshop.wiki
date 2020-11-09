@@ -41,7 +41,11 @@ Moving from a Compose file to a deployable setup in a (not-quite-yet-)Production
 * [Slides](https://docs.google.com/presentation/d/1bsXlnZFimpUFZ1flhAI2wvIUvHhuLhdbQgkMGsF_AzY/edit?usp=sharing)
 
 ## Assignment
-Heroku offers an easy alternative to Docker Swarm. We can use Heroku's documentation for [deploying an app with Docker](https://devcenter.heroku.com/articles/container-registry-and-runtime) - details to follow.
+Heroku offers an easy alternative to Docker Swarm. Let's try deploying and scaling our React Base image. 
+We can follow Heroku's documentation for [deploying an app with Docker](https://devcenter.heroku.com/articles/container-registry-and-runtime).
+* You can use RS's account (devs@rootstrap.com) to create a temporary app using free dynos.
+* Keep in mind Heroku assigns a random port to each application instance, so the Dockerfile needs to support this for the app to work.
+
 
 ### Solution
 [TBD]
