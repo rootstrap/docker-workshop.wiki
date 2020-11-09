@@ -42,11 +42,18 @@ Moving from a Compose file to a deployable setup in a (not-quite-yet-)Production
 * [Recording](https://us02web.zoom.us/rec/share/84Es6h0oYTIKbd8tJbKaLUYImMWr5m5JoH9yjUGwMe5uJkUG1nA3vf0U4uugTG9E.tjK5-11r80tKkyyO)
 
 ## Assignment
-Heroku offers an easy alternative to Docker Swarm. Let's try deploying and scaling our React Base image. 
-We can follow Heroku's documentation for [deploying an app with Docker](https://devcenter.heroku.com/articles/container-registry-and-runtime).
-* You can use RS's account (devs@rootstrap.com) to create a temporary app using free dynos.
-* Keep in mind Heroku assigns a random port to each application instance, so the Dockerfile needs to support this for the app to work.
+Heroku offers an easy alternative to Docker Swarm. Let's try deploying and scaling our Stack. 
+For this we can follow Heroku's documentation for [deploying an app with Docker](https://devcenter.heroku.com/articles/container-registry-and-runtime). You can use RS's account (devs@rootstrap.com) to create temporary apps using free dynos and addons.
 
+We should deploy two apps:
+* For the API:
+    * build, push and release the Rails Base image
+    * Include a Postgres addon and validate the API can connect and run migrations against it
+* For the Frontend:
+    * build, push and release the React Base image
+    * Include the API endpoint in its environment settings
+
+* IMPORTANT: Keep in mind Heroku assigns a random port to each application instance, so the Dockerfiles need to be adjusted to account for this
 
 ### Solution
 [TBD]
