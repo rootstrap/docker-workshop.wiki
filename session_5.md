@@ -20,8 +20,8 @@
 
 * [Learn Docker! Section 3 - subsection 'Optimal Images'](https://learndocker.online/courses/3/183?expandedSection=outline)
 * [Learn Docker! Section 4 - subsection 'Developing with Docker'](https://learndocker.online/courses/4/267?expandedSection=outline)
-* [Docker Deep Dive Section 5 - Working with Images](https://app.pluralsight.com/course-player?clipId=2abb82d1-2e6b-4441-8cf7-d51827827dfc) 
-* [Docker Deep Dive Section 6 - Containerizing an App](https://app.pluralsight.com/course-player?clipId=ad37d331-dfb3-4c9f-83cf-dc3029d0f4e8) 
+* [Docker Deep Dive Section 5 - Working with Images](https://app.pluralsight.com/course-player?clipId=2abb82d1-2e6b-4441-8cf7-d51827827dfc) - esp. review the 'Images in Detail' lecture
+* [Docker Deep Dive Section 6 - Containerizing an App](https://app.pluralsight.com/course-player?clipId=ad37d331-dfb3-4c9f-83cf-dc3029d0f4e8) - esp. review the 'Multi-stage Builds' lecture 
 
 ## Recommended Hands-on Demos
 
