@@ -1,0 +1,42 @@
+# Session 5 - Optimizing Images
+
+(Dramatically) improving the performance of our Docker workflows by making use of the build cache, optimized base images and multi-stage builds
+
+<img src="https://miro.medium.com/max/3284/1*0NVql0UcFLTIDAEb9ucG9A.png" height="300" />
+
+## Topics
+
+* Why size matters
+* Leveraging the build cache
+* Optimal base images: Alpine distributions
+* Multi-stage builds: separating build-chain from runtime
+* Miscelaneous Best Practices
+
+## Pre-Reqs
+
+* Sessions 1-3
+
+## Recommended reading and lectures
+
+* [Learn Docker! Section 3 - subsection 'Optimal Images'](https://learndocker.online/courses/3/183?expandedSection=outline)
+* [Learn Docker! Section 4 - subsection 'Developing with Docker'](https://learndocker.online/courses/4/267?expandedSection=outline)
+* [Docker Deep Dive](https://app.pluralsight.com/course-player?clipId=6ad37995-0400-4e46-8ab3-1ffe91c677e4) 
+* [Docker Deep Dive]() 
+
+## Recommended Hands-on Demos
+
+* [Play with Docker - Multi-Stage builds](https://training.play-with-docker.com/multi-stage/)
+
+## Reference documentation
+
+* [docker build](https://docs.docker.com/engine/reference/commandline/build/)
+* [Docker Development Best Practices](https://docs.docker.com/develop/dev-best-practices/)
+
+## Session content
+
+* [Slides]()
+* [Recording]()
+
+## Assignment
+
+We'll try to generate a multi-stage Dockerfile for the React Base. More details coming soon...
