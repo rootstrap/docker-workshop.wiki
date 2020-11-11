@@ -25,7 +25,6 @@
 
 * ***BONUS*** reading: [The 12-factor App Manifesto](https://12factor.net) as an overarching philosophy when developing containerized apps. Of particular relevance to Docker images is **section 6**: Design the app to execute as (ideally one) stateless processes  
 
-
 ## Recommended Hands-on Demos
 
 * [Play with Docker - Multi-Stage builds](https://training.play-with-docker.com/multi-stage/)
@@ -37,7 +36,7 @@
 
 ## Session content
 
-* [Slides]()
+* [Slides](https://docs.google.com/presentation/d/1k4HEc3eWfPBAm0-Sl9qXVgSDubznZtz8MA8NacVjJdE/edit?usp=sharing)
 * [Recording]()
 
 ## Assignment
