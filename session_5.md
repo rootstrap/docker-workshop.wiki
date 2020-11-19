@@ -41,4 +41,13 @@
 
 ## Assignment
 
-We'll try to generate a multi-stage Dockerfile for the React Base. More details coming soon...
+The current image for the React Base is huge (almost 1.9GB). Using the Alpine version of the Node base image instead of the default Debian-based allows us to reduce it by about 500MB, but that is still too big. So we'll try to generate a multi-stage Dockerfile for this base than can be included in the repo and published to Docker Hub.
+***Important***:
+* We do not want to include SSR in the resulting image, as we have done in the previous example, since that means we'll need a large part of the node_modules folder in the final image and there is not much margin for size reduction. So instead of `build:server` and `build:client` we want to use plain `build` which should result in a `/dist` folder containing every file needed by our app, which is all that needs to be present in the final image.
+**Some tips**:
+* Use `cypress/base` as base image instead of Node, as it has all dependencies (there is an image for every node version)
+* Use Yarn instead of NPM for building the app, as it has better dependency management.
+* The final image can be based on the example shown (`multi-stage-react-app-example`) which uses an Nginx base image with default configuration for serving the app files
+
+### Solution
+[TBD]
