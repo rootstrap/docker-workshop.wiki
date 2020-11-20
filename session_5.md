@@ -37,7 +37,7 @@
 ## Session content
 
 * [Slides](https://docs.google.com/presentation/d/1k4HEc3eWfPBAm0-Sl9qXVgSDubznZtz8MA8NacVjJdE/edit?usp=sharing)
-* [Recording](https://us02web.zoom.us/rec/share/Sk2N8WJio9DUYqM_LaKbACkNK0mnFHakxmIPoRkCLPgLVrDD7xpTPOasmpZfETtv.Cq7CywTNAIZg0Vws?startTime=1605812697000)
+* [Recording](https://us02web.zoom.us/rec/share/6-gKorswmV14xCdUk_4-6pz3UDwCQubd26j42P7TztXcnNSn1UpnktAz34GLrNQi.spy_trzPBMX0646E)
 
 ## Assignment
 
