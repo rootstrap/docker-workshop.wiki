@@ -29,13 +29,14 @@ A recap of techniques and tooling for troubleshooting and managing our dockerize
 * [docker scan](https://docs.docker.com/engine/scan/)
 * [Docker plugin system](https://docs.docker.com/engine/extend/)
 * [Docker Desktop for Mac](https://hub.docker.com/editions/community/docker-ce-desktop-mac)
-* [Visual Studio Code Docker extension](https://code.visualstudio.com/docs/containers/debug-common)
+* [Visual Studio Code Docker extension](https://code.visualstudio.com/docs/containers/overview)
 * [cAdvisor](https://hub.docker.com/r/google/cadvisor/)
 * [NewRelic and Docker](https://newrelic.com/partner/docker)
 
 ## Session Content
 
-[TBD]
+* [Slides](https://docs.google.com/presentation/d/1E2jkNthZ4Dx3xKw1zxvyv_kdXjMwwCMlNuq-AdUinLE/edit?usp=sharing)
+* Recording
 
 ## Assignment
 
