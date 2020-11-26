@@ -1,14 +1,15 @@
 # Session 6 - Tooling and Debugging
 
-A recap of techniques and tooling for troubleshooting and managing our dockerized apps, including a demo of the potential for the Visual Studio Code extension for Docker
+A recap of techniques and tooling for troubleshooting and managing our dockerized apps, including a demo of the Visual Studio Code extension for Docker
 
 <img src="https://miro.medium.com/max/1200/0*BvwhA2Qbw3sjItZ1.jpg" height="300" />
 
 ## Topics
 
-* Common debug techniques
 * Logging strategies
-* Container-level metrics 
+* Common debug techniques
+* Docker plugins
+* Capturing Container-level metrics 
 * Visual Studio Code Docker extension demo
 * What to learn next? 
 
@@ -19,13 +20,14 @@ A recap of techniques and tooling for troubleshooting and managing our dockerize
 ## Recommended lectures
 
 * [Learn Docker! Section 4 - Adopting Docker](https://learndocker.online/courses/4/overview/info?expandedSection=outline)
-* [Debugging Tips](https://dev.to/sidpalas/debugging-docker-containers-3cgj)
+* [Debugging Tips](https://www.youtube.com/watch?v=qCCj7qy72Bg)
 * [Demo of VS Code for Docker](https://www.youtube.com/watch?v=sUZxIWDUicA)
 
 ## Reference Documentation
 
 * [Docker Logging](https://docs.docker.com/config/containers/logging/configure/)
 * [docker scan](https://docs.docker.com/engine/scan/)
+* [Docker plugin system](https://docs.docker.com/engine/extend/)
 * [Docker Desktop for Mac](https://hub.docker.com/editions/community/docker-ce-desktop-mac)
 * [Visual Studio Code Docker extension](https://code.visualstudio.com/docs/containers/debug-common)
 * [cAdvisor](https://hub.docker.com/r/google/cadvisor/)
@@ -37,4 +39,11 @@ A recap of techniques and tooling for troubleshooting and managing our dockerize
 
 ## Assignment
 
-[TBD]
+Debug the Rails Base running on a container from VSCode. We should:
+* Install the Ruby and Docker extensions in VSCode
+* Include the `ruby-debug-ide` gem in the Gemfile
+* Create a 'debug' stage in the multistage Dockerfile from the previous session, and build it
+* Setup a `launch.json` file for VSCode pointing to the port exposed by the debugger
+* Launch a container selecting the 'Listen for rdebug-ide' option in the debug panel
+
+***If you do not use VSCode***, try figuring out how to run the same from your IDE of choice!
