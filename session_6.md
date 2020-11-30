@@ -36,7 +36,7 @@ A recap of techniques and tooling for troubleshooting and managing our dockerize
 ## Session Content
 
 * [Slides](https://docs.google.com/presentation/d/1E2jkNthZ4Dx3xKw1zxvyv_kdXjMwwCMlNuq-AdUinLE/edit?usp=sharing)
-* Recording
+* [Recording](https://us02web.zoom.us/rec/share/rQW1zhfQtErx0TyiE4S1hJ4t6O1WgwycOReRgQsQS2PL3r4n0uTmWSjvqLz2RQsy._dxgaaQIyb7a7Wr1)
 
 ## Assignment
 
